@@ -1,0 +1,27 @@
+body { font-family: Arial, sans-serif; background:#f6f7fb; margin:0; padding:0; }
+.container { max-width:900px; margin:30px auto; padding:0 16px; }
+header { text-align:center; margin-bottom:18px; }
+.card { background:#fff; padding:18px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+input[type="url"] { width:100%; padding:10px; font-size:16px; margin:8px 0; box-sizing:border-box; }
+button { padding:10px 16px; background:#0b5ed7; color:#fff; border:none; border-radius:6px; cursor:pointer; }
+.alert { background:#ffe8e8; color:#a00; padding:8px; margin-bottom:10px; border-radius:4px; }
+.note { color:#666; margin-top:10px; font-size:13px; }
+.box { background:#fafafa; padding:12px; border-radius:6px; white-space:pre-wrap; max-height:400px; overflow:auto; }
+
+
+/* body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 50px;
+}
+input {
+    padding: 8px;
+    width: 300px;
+}
+button {
+    padding: 8px 15px;
+}
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+} */

@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="card">
+    {% if error %}
+      <div class="alert">{{ error }}</div>
+    {% endif %}
+    <form action="{{ url_for('process') }}" method="post">
+      <label for="youtube_url">YouTube Video URL</label><br>
+      <input type="url" id="youtube_url" name="youtube_url" placeholder="https://www.youtube.com/..." required>
+      <button type="submit">Summarize</button>
+    </form>
+    <p class="note">Tip: short lectures (≤ 20–30 minutes) process faster.</p>
+  </div>
+{% endblock %}
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>TubeTutor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>TubeTutor - YouTube Lecture Summarizer</h1>
+
+    <form id="summaryForm">
+        <input type="text" name="youtube_url" placeholder="Enter YouTube URL" required>
+        <button type="submit">Summarize</button>
+    </form>
+
+    <p id="status"></p>
+    <div id="result"></div>
+
+    <script>
+        document.getElementById("summaryForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            document.getElementById("status").textContent = "Processing... Please wait.";
+            document.getElementById("result").innerHTML = "";
+
+            const formData = new FormData(this);
+
+            fetch("/summarize", {
+                method: "POST",
+                body: formData
+            })
+            .then(res => res.json())
+            .then(data => {
+                if (data.error) {
+                    document.getElementById("status").textContent = "Error: " + data.error;
+                } else {
+                    document.getElementById("status").textContent = "Summary Ready:";
+                    document.getElementById("result").textContent = data.summary;
+                }
+            })
+            .catch(err => {
+                document.getElementById("status").textContent = "Error: " + err;
+            });
+        });
+    </script>
+</body>
+</html> -->

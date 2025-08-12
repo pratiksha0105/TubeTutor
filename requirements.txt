@@ -1,0 +1,7 @@
+Flask
+python-dotenv
+yt-dlp
+requests
+pytube
+assemblyai
+

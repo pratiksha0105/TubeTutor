@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="card">
+    <p><strong>Video:</strong> <a href="{{ video_url }}" target="_blank">{{ video_url }}</a></p>
+
+    <h3>Summary</h3>
+    {% if summary %}
+      <pre class="box">{{ summary }}</pre>
+    {% else %}
+      <p>No summary returned.</p>
+    {% endif %}
+
+    <h3>Full Transcript</h3>
+    <pre class="box">{{ transcript }}</pre>
+
+    <a href="{{ url_for('index') }}">Summarize another</a>
+  </div>
+{% endblock %}
